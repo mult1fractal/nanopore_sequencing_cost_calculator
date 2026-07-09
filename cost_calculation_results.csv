@@ -1,0 +1,10 @@
+﻿Item,Type,Cost/Run (excl),Cost/Sample (excl),Cost/Run (incl),Cost/Sample (incl)
+ZymoBIOMICS DNA Miniprep Kit (Lysis Tubes),variable,"53,58","6,70","63,76","7,97"
+Promethion Flow cell,fixed,"940,00","117,50","1.118,60","139,82"
+lsk114.24,fixed,"121,67","15,21","144,78","18,10"
+NEBNext FFPE Repair Mix l,variable,"59,08","7,39","70,31","8,79"
+NEBNext Ultra II End Repair/dA-Tailing Module l,variable,"75,83","9,48","90,24","11,28"
+Blunt/TA Ligase Master Mix l,variable,"39,33","4,92","46,81","5,85"
+NEBNext Quick Ligation Module,variable,"127,28","15,91","151,46","18,93"
+
+TOTAL,,"1.416,78","177,10","1.685,97","210,75"
